@@ -190,44 +190,6 @@ Google-Playstore-EDA/
 
 ---
 
-## ⚙️ Setup & Installation
-
-### Prerequisites
-
-- Python 3.10 or higher
-- pip or conda package manager
-- Jupyter Notebook / JupyterLab
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/ompatilm4-web/Google-Playstore-EDA.git
-cd Google-Playstore-EDA
-```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## 🚀 How to Run
-
-```bash
-# Launch Jupyter Notebook
-jupyter notebook
-
-# Open the analysis notebook
-# Navigate to: Notebook/Google_Playstore_EDA.ipynb
-# Run All Cells: Kernel → Restart & Run All
-```
-
-> ⚠️ **Note:** Make sure the dataset files are present in the `Data/` directory before running the notebook.
-
----
-
 ## 📋 Results Summary
 
 | Analysis | Finding |
@@ -253,25 +215,7 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👤 Author
-
-<div align="center">
-
-**Om Patil**
-
-[![GitHub](https://img.shields.io/badge/GitHub-ompatilm4--web-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ompatilm4-web)
-
-*If you found this project helpful, please consider giving it a ⭐ star!*
-
-</div>
-
----
 
 <!-- Animated Footer -->
 <div align="center">
